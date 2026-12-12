@@ -1,0 +1,1 @@
+ALTER TABLE `bookings` ADD `hostId` int NOT NULL;

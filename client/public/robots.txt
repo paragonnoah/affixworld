@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /host
+Disallow: /vendor-dashboard
+Disallow: /settings
+Disallow: /checkout
+Disallow: /cart
+Disallow: /payment/
+Disallow: /orders/
+Disallow: /referrals
+Disallow: /match
+
+Sitemap: https://affixworld.com/sitemap.xml

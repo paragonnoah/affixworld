@@ -1,0 +1,12 @@
+{
+  "name": "Affix — Stay, Ride & Wear",
+  "short_name": "Affix",
+  "description": "Book premium stays and rides, and shop Royale Wear.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#e8460a",
+  "icons": [
+    { "src": "/favicon.png", "sizes": "128x128", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
